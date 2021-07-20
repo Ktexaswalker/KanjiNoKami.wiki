@@ -20,7 +20,7 @@ Tu vaina ya posee tal herramienta.
 Usa eso que llamáis, "dedo".
 (imagen dedo)
 En ti, hay almenos 3 kanji almacenados
-Emoción, Sentimiento y Memoria.
+Emoción 感動(かんどう), Sentimiento 感情(かんじょう) y Memoria 記憶(きおく).
 Puede que no seas muy bueno en alguno de ellos, pero te aseguro que Sekai-sama marcó a tus ancestros con esos 3 kanji.
 Hay miles de kanjis más, pero por el momento, enfócate en esos 3 para recordar los trazos de la mannenhitsu.
 
@@ -91,7 +91,7 @@ Escribe 万年筆 para obtener una herramienta de creación mas precisa.
 
 Has obtenido una Mannenhitsu del mundo digital
 Esta herramienta del mundo digital, te permite crear con mayor precisión la vida dentro de espacio de creación, sin interferir con la nada.
-Ahora intenta crear un rio y selecciona el grosor de pluma de la 万年筆. Traza un recorrido hasta terminar el agua.
+Ahora intenta crear un rio 川 y selecciona el grosor de pluma de la 万年筆. Traza un recorrido hasta terminar el agua.
 
 REGLAS DEL JUEGO:
 -Un dios hijo no puede modificar el mundo del dios principal.
