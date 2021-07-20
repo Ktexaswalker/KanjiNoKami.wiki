@@ -144,7 +144,8 @@ Ahora intenta crear un rio 川 y selecciona el grosor de pluma de la 万年筆. 
 
 
 
-REGLAS DEL JUEGO:
+
+## REGLAS DEL JUEGO:
 1. Un dios hijo no puede modificar el mundo del dios principal.
 2. Donde hay vida hay muerte.
 3. No hay muerte en el vacío, solo, puede haber creación.
