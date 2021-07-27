@@ -1,0 +1,1 @@
+https://towardsdatascience.com/creating-a-japanese-handwriting-recognizer-70be12732889
